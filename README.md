@@ -11,8 +11,6 @@ Islamic University of Technology (IUT), Bangladesh
 
 🔬 Research Interests
 
-Digital System Design and Computer Architecture
-
 Semiconductor Device Physics
 
 Artificial Intelligence and Machine Learning
@@ -20,6 +18,9 @@ Artificial Intelligence and Machine Learning
 Biomedical Signal Processing
 
 Embedded Systems
+
+Digital System Design and Computer Architecture
+
 
 💻 Technical Skills
 
